@@ -1,0 +1,31 @@
+{
+  "name": "qoder-sub-2api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "models": "node scripts/models.ts",
+    "balance": "node scripts/balance.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "install:startup": "pwsh -NoProfile -NonInteractive -File scripts/startup.ps1 install",
+    "uninstall:startup": "pwsh -NoProfile -NonInteractive -File scripts/startup.ps1 uninstall",
+    "status": "pwsh -NoProfile -NonInteractive -File scripts/startup.ps1 status",
+    "restart": "pwsh -NoProfile -NonInteractive -File scripts/startup.ps1 restart",
+    "stop": "pwsh -NoProfile -NonInteractive -File scripts/startup.ps1 stop"
+  },
+  "dependencies": {
+    "@qoder-ai/qoder-agent-sdk": "1.0.62",
+    "sharp": "^0.35.6",
+    "zod": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}

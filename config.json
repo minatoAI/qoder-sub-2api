@@ -1,0 +1,5 @@
+{
+  "defaultEffort": "max",
+  "contextWindow": 1000000,
+  "maxConcurrent": 16
+}
